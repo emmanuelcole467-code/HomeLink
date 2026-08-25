@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HomeLink - Browse Homes</title>
+
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+
+        <div class="logo-area">
+            <img src="images/logo.png" alt="HomeLink Logo">
+            <span>HomeLink</span>
+        </div>
+
+        <nav class="navigation">
+            <a href="#" class="active">Browse Homes</a>
+            <a href="#">Post Property</a>
+        </nav>
+
+        <div class="account-area">
+            <a href="#">Login</a>
+            <button class="signup-btn">Sign up</button>
+
+            <div class="profile">
+                <span>👩</span>
+            </div>
+        </div>
+
+    </header>
+
+
+    <!-- ================= MAIN ================= -->
+    <main class="main-container">
+
+        <!-- PAGE TITLE -->
+        <section class="page-heading">
+
+            <div>
+                <h1>Browse Homes</h1>
+                <p>Showing 124 properties matching your criteria</p>
+            </div>
+
+            <div class="sort-area">
+                <span>Sort by:</span>
+
+                <select id="sortSelect">
+                    <option>Newest Listed</option>
+                    <option>Lowest Price</option>
+                    <option>Highest Price</option>
+                </select>
+            </div>
+
+        </section>
+
+
+        <!-- ================= CONTENT ================= -->
+        <section class="content">
+
+            <!-- SIDEBAR -->
+            <aside class="sidebar">
+
+                <h2>Filters</h2>
+
+                <button class="clear-btn" id="clearFilters">
+                    Clear All
+                </button>
+
+
+                <!-- LOCATION -->
+                <div class="filter-section">
+
+                    <label>LOCATION</label>
+
+                    <div class="location-input">
+                        <span>⌖</span>
+                        <input type="text" id="locationInput" placeholder="City, Neighborhood...">
+                    </div>
+
+                </div>
+
+
+                <!-- PRICE -->
+                <div class="filter-section">
+
+                    <label>PRICE RANGE</label>
+
+                    <div class="price-inputs">
+
+                        <input type="number" id="minPrice" placeholder="Min">
+
+                        <span>-</span>
+
+                        <input type="number" id="maxPrice" placeholder="Max">
+
+                    </div>
+
+                </div>
+
+
+                <!-- PROPERTY TYPE -->
+                <div class="filter-section">
+
+                    <label>PROPERTY TYPE</label>
+
+                    <label class="check-option">
+                        <input type="checkbox" checked>
+                        <span>Single Family</span>
+                    </label>
+
+                    <label class="check-option">
+                        <input type="checkbox" checked>
+                        <span>Condo / Apt</span>
+                    </label>
+
+                    <label class="check-option">
+                        <input type="checkbox">
+                        <span>Townhouse</span>
+                    </label>
+
+                    <label class="check-option">
+                        <input type="checkbox">
+                        <span>Multi-Family</span>
+                    </label>
+
+                </div>
+
+
+                <!-- VERIFIED -->
+                <div class="verified-box">
+
+                    <span>⚙</span>
+
+                    <span>Verified Only</span>
+
+                    <label class="switch">
+                        <input type="checkbox" id="verifiedToggle">
+                        <span class="slider"></span>
+                    </label>
+
+                </div>
+
+            </aside>
+
+
+            <!-- ================= PROPERTY AREA ================= -->
+            <div class="property-area">
+
+                <!-- FILTER TAGS -->
+                <div class="filter-tags">
+
+                    <span class="tag">
+                        Los Angeles, CA
+                        <button>×</button>
+                    </span>
+
+                    <span class="tag">
+                        1.5M FCFA - 3M FCFA
+                        <button>×</button>
+                    </span>
+
+                    <span class="tag">
+                        Verified Only
+                        <button>×</button>
+                    </span>
+
+                </div>
+
+
+                <!-- PROPERTY GRID -->
+                <div class="property-grid" id="propertyGrid">
+
+
+                    <!-- PROPERTY 1 -->
+                    <article class="property-card featured" data-price="2450000"
+                        data-location="Beverly Hills, CA 90210">
+
+                        <div class="property-image">
+
+                            <img src="images/property1.jpg" alt="Modern Architectural Estate">
+
+                            <span class="verified">
+                                ✓ VERIFIED
+                            </span>
+
+                            <span class="featured-label">
+                                Featured
+                            </span>
+
+                            <button class="heart">
+                                ♡
+                            </button>
+
+                        </div>
+
+
+                        <div class="property-info">
+
+                            <h2>2,450,000FCFA</h2>
+
+                            <button class="card-heart">
+                                ♡
+                            </button>
+
+                            <h3>Modern Architectural Estate</h3>
+
+                            <p class="location">
+                                ⌖ Beverly Hills, CA 90210
+                            </p>
+
+
+                            <div class="property-details">
+
+                                <div>
+                                    <small>BEDS</small>
+                                    <strong>4</strong>
+                                </div>
+
+                                <div>
+                                    <small>BATHS</small>
+                                    <strong>5</strong>
+                                </div>
+
+                                <div>
+                                    <small>SQFT</small>
+                                    <strong>4,200</strong>
+                                </div>
+
+                            </div>
+
+
+                            <div class="card-buttons">
+
+                                <button class="connect-btn">
+                                    ▢ Connect
+                                </button>
+
+                                <button class="more-btn">
+                                    ...
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROPERTY 2 -->
+                    <article class="property-card" data-price="1850000" data-location="Downtown LA, 90015">
+
+                        <div class="property-image">
+
+                            <img src="images/property2.jpg" alt="Skyline Penthouse Suite">
+
+                            <span class="verified">
+                                ✓ VERIFIED
+                            </span>
+
+                            <button class="heart">
+                                ♡
+                            </button>
+
+                        </div>
+
+
+                        <div class="property-info">
+
+                            <h2>1,850,000FCFA</h2>
+
+                            <h3>Skyline Penthouse Suite</h3>
+
+                            <p class="location">
+                                ⌖ Downtown LA, 90015
+                            </p>
+
+
+                            <div class="property-details">
+
+                                <div>
+                                    <small>BEDS</small>
+                                    <strong>3</strong>
+                                </div>
+
+                                <div>
+                                    <small>BATHS</small>
+                                    <strong>3.5</strong>
+                                </div>
+
+                                <div>
+                                    <small>SQFT</small>
+                                    <strong>2,800</strong>
+                                </div>
+
+                            </div>
+
+
+                            <button class="details-btn">
+                                View Details
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROPERTY 3 -->
+                    <article class="property-card" data-price="3200000" data-location="Hollywood Hills, 90068">
+
+                        <div class="property-image">
+
+                            <img src="images/property3.jpg" alt="Mediterranean Villa Retreat">
+
+                            <span class="verified">
+                                ✓ VERIFIED
+                            </span>
+
+                            <button class="heart">
+                                ♡
+                            </button>
+
+                        </div>
+
+
+                        <div class="property-info">
+
+                            <h2>3,200,000FCFA</h2>
+
+                            <h3>Mediterranean Villa Retreat</h3>
+
+                            <p class="location">
+                                ⌖ Hollywood Hills, 90068
+                            </p>
+
+
+                            <div class="property-details">
+
+                                <div>
+                                    <small>BEDS</small>
+                                    <strong>5</strong>
+                                </div>
+
+                                <div>
+                                    <small>BATHS</small>
+                                    <strong>6</strong>
+                                </div>
+
+                                <div>
+                                    <small>SQFT</small>
+                                    <strong>5,100</strong>
+                                </div>
+
+                            </div>
+
+
+                            <button class="details-btn">
+                                View Details
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROPERTY 4 -->
+                    <article class="property-card" data-price="1150000" data-location="Silver Lake, 90026">
+
+                        <div class="property-image">
+
+                            <img src="images/property4.jpg" alt="Zen Inspired Townhome">
+
+                            <button class="heart">
+                                ♡
+                            </button>
+
+                        </div>
+
+
+                        <div class="property-info">
+
+                            <h2>1,150,000FCFA</h2>
+
+                            <h3>Zen Inspired Townhome</h3>
+
+                            <p class="location">
+                                ⌖ Silver Lake, 90026
+                            </p>
+
+
+                            <div class="property-details">
+
+                                <div>
+                                    <small>BEDS</small>
+                                    <strong>2</strong>
+                                </div>
+
+                                <div>
+                                    <small>BATHS</small>
+                                    <strong>2.5</strong>
+                                </div>
+
+                                <div>
+                                    <small>SQFT</small>
+                                    <strong>1,850</strong>
+                                </div>
+
+                            </div>
+
+
+                            <button class="details-btn">
+                                View Details
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <!-- ================= PAGINATION ================= -->
+                <div class="pagination">
+
+                    <button>‹</button>
+
+                    <button class="current">1</button>
+
+                    <button>2</button>
+
+                    <button>3</button>
+
+                    <span>...</span>
+
+                    <button>12</button>
+
+                    <button>›</button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+
+        <div class="footer-left">
+
+            <div class="footer-logo">
+                <img src="images/logo.png" alt="HomeLink">
+                <span>HomeLink</span>
+            </div>
+
+            <p>
+                The professional standard in real estate
+                <br>
+                connections. Effortless authority in every search.
+            </p>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <div>
+                <h3>COMPANY</h3>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+            </div>
+
+            <div>
+                <h3>SUPPORT</h3>
+                <a href="#">Help Center</a>
+                <a href="#">Contact</a>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script2.js"></script>
+
+</body>
+
+</html>

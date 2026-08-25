@@ -1,0 +1,612 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f7f8fc;
+    color: #071426;
+}
+
+
+/* ================= HEADER ================= */
+
+.header {
+    height: 80px;
+    background: #ffffff;
+    border-bottom: 1px solid #edf0f5;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 38px;
+}
+
+
+/* Logo */
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-box {
+    width: 32px;
+    height: 32px;
+
+    background: #ffffff;
+    border: 1px solid #edf0f5;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-house {
+    font-size: 18px;
+    color: #087f5b;
+}
+
+.logo-text {
+    font-size: 20px;
+    font-weight: 600;
+    color: #111827;
+}
+
+
+/* Navigation */
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: #4b5563;
+    font-size: 15px;
+}
+
+.navigation a.active {
+    color: #087f5b;
+    font-weight: 600;
+}
+
+
+/* Account */
+
+.account-area {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.login {
+    color: #111827;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.signup {
+    border: none;
+    background: #087f5b;
+    color: white;
+
+    padding: 12px 24px;
+    border-radius: 25px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.profile-icon {
+    width: 32px;
+    height: 32px;
+
+    border-radius: 50%;
+
+    background: #101827;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 17px;
+}
+
+
+/* ================= MAIN ================= */
+
+main {
+    min-height: 900px;
+}
+
+.listing-section {
+    padding: 70px 20px 80px;
+}
+
+
+/* Heading */
+
+.page-heading {
+    text-align: center;
+    margin-bottom: 58px;
+}
+
+.page-heading h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: -1.5px;
+}
+
+.page-heading p {
+    font-size: 19px;
+    line-height: 1.5;
+    color: #4b4f58;
+}
+
+
+/* ================= FORM CARD ================= */
+
+.form-card {
+    width: 715px;
+    max-width: 100%;
+
+    margin: auto;
+
+    background: white;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.08);
+
+    position: relative;
+
+    overflow: hidden;
+
+    padding: 40px;
+}
+
+
+/* Green progress bar */
+
+.progress-line {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 25%;
+    height: 4px;
+
+    background: #087f5b;
+}
+
+
+/* Form header */
+
+.form-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 42px;
+}
+
+.form-header h2 {
+    font-size: 21px;
+    font-weight: 600;
+}
+
+
+/* Progress dots */
+
+.progress-dots {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.dot {
+    width: 9px;
+    height: 9px;
+
+    border-radius: 50%;
+
+    background: #dbe8fa;
+}
+
+.dot.active {
+    background: #087f5b;
+}
+
+
+/* ================= FORM ================= */
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    letter-spacing: 0.5px;
+
+    margin-bottom: 8px;
+
+    color: #172033;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+
+    border: none;
+
+    outline: none;
+
+    background: #f7f8fc;
+
+    border-radius: 5px;
+
+    padding: 17px;
+
+    font-size: 16px;
+
+    color: #202733;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #525963;
+}
+
+.form-group textarea {
+    height: 180px;
+
+    resize: none;
+
+    line-height: 1.5;
+}
+
+
+/* ================= CATEGORY ================= */
+
+.category-buttons {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 16px;
+}
+
+.category {
+    height: 64px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    background: #f7f8fc;
+
+    color: #52555c;
+
+    font-size: 15px;
+
+    cursor: pointer;
+}
+
+.category.active {
+    background: #071426;
+    color: white;
+}
+
+
+/* ================= BUTTON ================= */
+
+.button-area {
+    display: flex;
+
+    justify-content: flex-end;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-top: 45px;
+}
+
+.next-button,
+.submit-button {
+    border: none;
+
+    background: #071426;
+
+    color: white;
+
+    padding: 14px 25px;
+
+    border-radius: 25px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.next-button:hover,
+.submit-button:hover {
+    background: #087f5b;
+}
+
+.back-button {
+    border: 1px solid #d8dce4;
+
+    background: white;
+
+    color: #071426;
+
+    padding: 13px 24px;
+
+    border-radius: 25px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+
+/* ================= STEPS ================= */
+
+.form-step {
+    display: none;
+}
+
+.form-step.active-step {
+    display: block;
+}
+
+
+/* ================= IMAGE PREVIEW ================= */
+
+.preview-box {
+    height: 150px;
+
+    border: 2px dashed #dce1e9;
+
+    border-radius: 8px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #737983;
+
+    margin-top: 15px;
+
+    overflow: hidden;
+}
+
+.preview-box img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+/* ================= FOOTER ================= */
+
+.footer {
+    background: white;
+
+    border-top: 1px solid #eceef2;
+
+    padding: 30px 38px 0;
+}
+
+.footer-content {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 40px;
+
+    padding-bottom: 45px;
+}
+
+.footer-column {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+}
+
+.footer-column h3 {
+    font-size: 16px;
+
+    margin-bottom: 18px;
+
+    font-weight: 600;
+}
+
+.footer-column a {
+    text-decoration: none;
+
+    color: #555b64;
+
+    font-size: 14px;
+
+    margin-bottom: 13px;
+}
+
+.footer-column a:hover {
+    color: #087f5b;
+}
+
+
+/* ================= SOCIAL ICONS ================= */
+
+.social-icons {
+    display: flex;
+
+    align-items: center;
+
+    gap: 22px;
+
+    margin-top: 0;
+}
+
+.social-icon {
+    width: 25px;
+    height: 25px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #30343a;
+
+    text-decoration: none;
+}
+
+.social-icon svg {
+    width: 21px;
+    height: 21px;
+
+    fill: none;
+
+    stroke: currentColor;
+
+    stroke-width: 1.8;
+
+    stroke-linecap: round;
+
+    stroke-linejoin: round;
+}
+
+.social-icon:hover {
+    color: #087f5b;
+}
+
+
+/* ================= FOOTER BOTTOM ================= */
+
+.footer-bottom {
+    border-top: 1px solid #eceef2;
+
+    height: 70px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+.footer-bottom p {
+    font-size: 13px;
+
+    color: #4d525a;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 800px) {
+
+    .header {
+        padding: 0 20px;
+    }
+
+    .navigation {
+        gap: 12px;
+    }
+
+    .navigation a {
+        font-size: 13px;
+    }
+
+    .page-heading h1 {
+        font-size: 38px;
+    }
+
+    .form-card {
+        padding: 28px;
+    }
+
+    .footer-content {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .header {
+        height: auto;
+
+        padding: 18px;
+
+        flex-wrap: wrap;
+
+        gap: 15px;
+    }
+
+    .navigation {
+        order: 3;
+
+        width: 100%;
+
+        justify-content: center;
+    }
+
+    .account-area {
+        gap: 10px;
+    }
+
+    .category-buttons {
+        grid-template-columns: 1fr;
+    }
+
+    .page-heading {
+        margin-bottom: 35px;
+    }
+
+    .page-heading h1 {
+        font-size: 32px;
+    }
+
+    .page-heading p {
+        font-size: 16px;
+    }
+
+    .page-heading p br {
+        display: none;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
