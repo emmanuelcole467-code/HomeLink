@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HomeLink - Create your Listing</title>
+
+    <link rel="stylesheet" href="list.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="logo-area">
+            <img src="images/logo.png" alt="HomeLink Logo">
+            <span>HomeLink</span>
+        </div>
+
+        <nav class="navigation">
+            <a href="index.html">Home</a>
+            <a href="browse.html">Browse Property</a>
+            <a href="list.html" class="active">List Property</a>
+            <a href="about.html">About Us</a>
+        </nav>
+
+        <div class="account-area">
+            <a href="login.html">Login</a>
+
+            <button class="signup-btn">
+                <a href="signup.html">Sign Up</a>
+            </button>
+
+            <div class="profile">
+                <span>👩</span>
+            </div>
+        </div>
+
+    </header>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="main-container">
+
+        <!-- LEFT SIDE -->
+
+        <section class="left-section">
+
+            <div class="small-title">
+                [ POST PROPERTY ]
+            </div>
+
+            <h1>
+                Create your<br>
+                Listing
+            </h1>
+
+            <p class="intro">
+                Join our network of elite real estate
+                professionals. Reach thousands of active
+                buyers and renters daily.
+            </p>
+
+
+            <!-- STEPS -->
+
+            <div class="steps">
+
+                <div class="step active-step" id="stepIndicator1">
+
+                    <div class="step-number">1</div>
+
+                    <div class="step-text">
+                        <strong>Property Details</strong>
+                        <span>Location, specs & pricing</span>
+                    </div>
+
+                </div>
+
+
+                <div class="step" id="stepIndicator2">
+
+                    <div class="step-number">2</div>
+
+                    <div class="step-text">
+                        <strong>Contact Info</strong>
+                        <span>How buyers reach you</span>
+                    </div>
+
+                </div>
+
+
+                <div class="step" id="stepIndicator3">
+
+                    <div class="step-number">3</div>
+
+                    <div class="step-text">
+                        <strong>Visibility Tier</strong>
+                        <span>Maximize your reach</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- LEFT IMAGE -->
+
+            <div class="floor-plan">
+                <img src="images/floor-plan.jpg" alt="Property floor plan">
+            </div>
+
+        </section>
+
+
+        <!-- RIGHT SIDE -->
+
+        <section class="form-section">
+
+            <!-- ================= STEP 1 ================= -->
+
+            <div class="form-step active-form" id="formStep1">
+
+                <div class="form-heading">
+                    <span class="building-icon">▦</span>
+                    <h2>Property Details</h2>
+                </div>
+
+
+                <!-- Listing Purpose -->
+
+                <div class="form-row">
+
+                    <div class="form-group purpose-group">
+
+                        <label>Listing Purpose</label>
+
+                        <div class="purpose-buttons">
+
+                            <button type="button" class="purpose-btn" id="saleBtn">
+                                For Sale
+                            </button>
+
+                            <button type="button" class="purpose-btn selected" id="rentBtn">
+                                For Rent
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Property Type -->
+
+                    <div class="form-group">
+
+                        <label for="propertyType">
+                            Property Type
+                        </label>
+
+                        <select id="propertyType">
+                            <option>Apartment</option>
+                            <option>House</option>
+                            <option>Room</option>
+                            <option>Store</option>
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Location -->
+
+                <div class="form-group">
+
+                    <label for="location">
+                        Exact Location
+                    </label>
+
+                    <div class="input-icon">
+
+                        <span>⌖</span>
+
+                        <input type="text" id="location" placeholder="e.g. 123 Marina Bay, District 4">
+
+                    </div>
+
+                </div>
+
+
+                <!-- Empty property area -->
+
+                <div class="form-group">
+
+                    <textarea class="large-empty" id="additionalDetails" placeholder=""></textarea>
+
+                </div>
+
+
+                <!-- Price / Bedrooms / Bathrooms -->
+
+                <div class="three-columns">
+
+                    <div class="form-group">
+
+                        <label for="price">
+                            Price (FCFA)
+                        </label>
+
+                        <div class="price-input">
+
+                            <span>FCFA</span>
+
+                            <input type="number" id="price" value="0" min="0">
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="bedrooms">
+                            Bedrooms
+                        </label>
+
+                        <input type="number" id="bedrooms" placeholder="e.g. 3" min="0">
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="bathrooms">
+                            Bathrooms
+                        </label>
+
+                        <input type="number" id="bathrooms" placeholder="e.g. 2" min="0">
+
+                    </div>
+
+                </div>
+
+
+                <!-- Description -->
+
+                <div class="form-group">
+
+                    <label for="description">
+                        Description
+                    </label>
+
+                    <textarea id="description"
+                        placeholder="Highlight key features, recent renovations, and neighborhood benefits..."></textarea>
+
+                </div>
+
+
+                <!-- Bottom -->
+
+                <div class="form-bottom">
+
+                    <span>STEP 1 OF 3</span>
+
+                    <button type="button" class="continue-btn" id="continue1">
+
+                        Continue
+                        <span>→</span>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ================= STEP 2 ================= -->
+
+            <div class="form-step" id="formStep2">
+
+                <div class="form-heading">
+
+                    <span class="building-icon">♙</span>
+
+                    <h2>Contact Information</h2>
+
+                </div>
+
+
+                <p class="step-description">
+                    Provide your contact details so interested
+                    buyers and renters can reach you.
+                </p>
+
+
+                <div class="form-group">
+
+                    <label for="fullName">
+                        Full Name
+                    </label>
+
+                    <input type="text" id="fullName" placeholder="e.g. John Doe">
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="email">
+                        Email Address
+                    </label>
+
+                    <input type="email" id="email" placeholder="e.g. johndoe@email.com">
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="phone">
+                        Phone Number
+                    </label>
+
+                    <div class="phone-input">
+
+                        <span>+237</span>
+
+                        <input type="tel" id="phone" placeholder="6XX XXX XXX">
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="preferredContact">
+                        Preferred Contact Method
+                    </label>
+
+                    <select id="preferredContact">
+
+                        <option>Phone Call</option>
+                        <option>WhatsApp</option>
+                        <option>Email</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-bottom">
+
+                    <button type="button" class="back-btn" id="back2">
+
+                        ← Back
+
+                    </button>
+
+                    <span>STEP 2 OF 3</span>
+
+                    <button type="button" class="continue-btn" id="continue2">
+
+                        Continue
+                        <span>→</span>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ================= STEP 3 ================= -->
+
+            <div class="form-step" id="formStep3">
+
+                <div class="form-heading">
+
+                    <span class="building-icon">★</span>
+
+                    <h2>Visibility Tier</h2>
+
+                </div>
+
+
+                <p class="step-description">
+                    Choose how you want your property to be
+                    displayed and promoted on HomeLink.
+                </p>
+
+
+                <!-- Tier 1 -->
+
+                <div class="tier selected-tier">
+
+                    <div class="tier-radio">
+                        <input type="radio" name="tier" checked>
+                    </div>
+
+                    <div class="tier-content">
+
+                        <h3>Standard</h3>
+
+                        <p>
+                            Your property will appear in the
+                            normal HomeLink listings.
+                        </p>
+
+                    </div>
+
+                    <strong>FREE</strong>
+
+                </div>
+
+
+                <!-- Tier 2 -->
+
+                <div class="tier">
+
+                    <div class="tier-radio">
+
+                        <input type="radio" name="tier">
+
+                    </div>
+
+                    <div class="tier-content">
+
+                        <h3>Featured</h3>
+
+                        <p>
+                            Get more visibility by placing your
+                            property higher in search results.
+                        </p>
+
+                    </div>
+
+                    <strong>25,000 FCFA</strong>
+
+                </div>
+
+
+                <!-- Tier 3 -->
+
+                <div class="tier">
+
+                    <div class="tier-radio">
+
+                        <input type="radio" name="tier">
+
+                    </div>
+
+                    <div class="tier-content">
+
+                        <h3>Premium</h3>
+
+                        <p>
+                            Maximum exposure with premium
+                            placement and promotion.
+                        </p>
+
+                    </div>
+
+                    <strong>50,000 FCFA</strong>
+
+                </div>
+
+
+                <!-- Bottom -->
+
+                <div class="form-bottom">
+
+                    <button type="button" class="back-btn" id="back3">
+
+                        ← Back
+
+                    </button>
+
+                    <span>STEP 3 OF 3</span>
+
+                    <button type="button" class="publish-btn" id="publishBtn">
+
+                        Publish Listing
+                        <span>✓</span>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ================= SUCCESS ================= -->
+
+            <div class="form-step success-step" id="successStep">
+
+                <div class="success-icon">
+                    ✓
+                </div>
+
+                <h2>Listing Submitted!</h2>
+
+                <p>
+                    Your property listing has been successfully
+                    submitted to HomeLink.
+                </p>
+
+                <button type="button" class="continue-btn" id="newListing">
+
+                    Create Another Listing
+
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="footer-left">
+
+            <div class="footer-logo">
+
+                <img src="images/logo.png" alt="HomeLink">
+
+                <span>HomeLink</span>
+
+            </div>
+
+            <p>
+                The professional standard in real estate
+                connections. Effortless authority in every search.
+            </p>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <div>
+
+                <h4>COMPANY</h4>
+
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+
+            </div>
+
+
+            <div>
+
+                <h4>SUPPORT</h4>
+
+                <a href="#">Help Center</a>
+                <a href="#">Contact</a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="list.js"></script>
+
+</body>
+
+</html>
